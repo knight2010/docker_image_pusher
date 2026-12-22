@@ -1,4 +1,4 @@
-grafana/k6
+#grafana/k6
 #支持指定架构
 #--platform=linux/arm64 kcloud/k6
 ghcr.io/tearoadtrade/gnm-docker:latest
